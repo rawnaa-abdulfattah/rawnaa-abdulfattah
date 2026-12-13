@@ -20,5 +20,5 @@ Working within a 10-member engineering team to develop a platform specialized in
 
 ### 📫 Connect with Me
 
-* **LinkedIn:** [[LinkidIn Profile (https://www.linkedin.com/in/rawnaa-abdulfattah-6b758b375/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bl171dkDESfuHWh5XZWrW4w%3D%3D)]]
+* **LinkedIn:** [Rawnaa Abdulfattah](https://www.linkedin.com/in/rawnaa-abdulfattah-6b758b375/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bl171dkDESfuHWh5XZWrW4w%3D%3D)
 * **Email:** [rawnaaabdulfattah@gmail.com]
